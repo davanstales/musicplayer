@@ -1,195 +1,420 @@
-const tracks = [
+const albums = [
   {
-    title: "Ocean Eyes",
-    artist: "The Blue Notes",
-    mood: "Feel-good",
-    category: "upbeat",
-    duration: "3:24",
-    art: "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?auto=format&fit=crop&w=120&q=80",
-    audio: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3",
+    key: "self-titled",
+    title: "Twenty One Pilots",
+    year: 2009,
+    cover: "debut",
+    accent: "#849ba2",
+    soft: "#eff3f4",
+    tracks: [
+      "Implicit Demand for Proof",
+      "Fall Away",
+      "The Pantaloon",
+      "Addict with a Pen",
+      "Friend, Please",
+      "March to the Sea",
+      "Johnny Boy",
+      "Oh, Ms. Believer",
+      "Air Catcher",
+      "Trapdoor",
+      "A Car, a Torch, a Death",
+      "Taxi Cab",
+      "Before You Start Your Day",
+      "Isle of Flightless Birds",
+    ],
   },
   {
-    title: "Slow Morning",
-    artist: "June Wilder",
-    mood: "Easy listening",
-    category: "chill",
-    duration: "4:12",
-    art: "https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=120&q=80",
-    audio: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3",
+    key: "regional-at-best",
+    title: "Regional at Best",
+    year: 2011,
+    cover: "regional",
+    accent: "#d98556",
+    soft: "#fcf2eb",
+    tracks: [
+      "Guns for Hands",
+      "Holding On to You",
+      "Ode to Sleep",
+      "Slowtown",
+      "Car Radio",
+      "Forest",
+      "Glowing Eyes",
+      "Kitchen Sink",
+      "Anathema",
+      "Lovely",
+      "Ruby",
+      "Trees",
+      "Be Concerned",
+      "Clear",
+    ],
   },
   {
-    title: "Somewhere, Softly",
-    artist: "Milo & The Sea",
-    mood: "Dreamy",
-    category: "chill",
-    duration: "3:48",
-    art: "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=120&q=80",
-    audio: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-3.mp3",
+    key: "vessel",
+    title: "Vessel",
+    year: 2013,
+    cover: "vessel",
+    accent: "#279fc2",
+    soft: "#eaf8fc",
+    tracks: [
+      "Ode to Sleep",
+      "Holding On to You",
+      "Migraine",
+      "House of Gold",
+      "Car Radio",
+      "Semi-Automatic",
+      "Screen",
+      "The Run and Go",
+      "Fake You Out",
+      "Guns for Hands",
+      "Trees",
+      "Truce",
+    ],
   },
   {
-    title: "Sunroom",
-    artist: "Paloma Day",
-    mood: "Good energy",
-    category: "upbeat",
-    duration: "3:06",
-    art: "https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=120&q=80",
-    audio: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-4.mp3",
+    key: "blurryface",
+    title: "Blurryface",
+    year: 2015,
+    cover: "blurryface",
+    accent: "#c84a4a",
+    soft: "#fcf0f0",
+    tracks: [
+      "Heavydirtysoul",
+      "Stressed Out",
+      "Ride",
+      "Fairly Local",
+      "Tear in My Heart",
+      "Lane Boy",
+      "The Judge",
+      "Doubt",
+      "Polarize",
+      "We Don't Believe What's on TV",
+      "Message Man",
+      "Hometown",
+      "Not Today",
+      "Goner",
+    ],
   },
   {
-    title: "Blue Hour",
-    artist: "Northbound",
-    mood: "Laid-back",
-    category: "chill",
-    duration: "4:01",
-    art: "https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=120&q=80",
-    audio: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-5.mp3",
+    key: "trench",
+    title: "Trench",
+    year: 2018,
+    cover: "trench",
+    accent: "#a99a24",
+    soft: "#f7f6e8",
+    tracks: [
+      "Jumpsuit",
+      "Levitate",
+      "Morph",
+      "My Blood",
+      "Chlorine",
+      "Smithereens",
+      "Neon Gravestones",
+      "The Hype",
+      "Nico and the Niners",
+      "Cut My Lip",
+      "Bandito",
+      "Pet Cheetah",
+      "Legend",
+      "Leave the City",
+    ],
+  },
+  {
+    key: "scaled-and-icy",
+    title: "Scaled and Icy",
+    year: 2021,
+    cover: "scaled",
+    accent: "#c96394",
+    soft: "#fcf0f7",
+    tracks: [
+      "Good Day",
+      "Choker",
+      "Shy Away",
+      "The Outside",
+      "Saturday",
+      "Never Take It",
+      "Mulberry Street",
+      "Formidable",
+      "Bounce Man",
+      "No Chances",
+      "Redecorate",
+    ],
+  },
+  {
+    key: "clancy",
+    title: "Clancy",
+    year: 2024,
+    cover: "clancy",
+    accent: "#c96731",
+    soft: "#fcf1e9",
+    tracks: [
+      "Overcompensate",
+      "Next Semester",
+      "Backslide",
+      "Midwest Indigo",
+      "Routines in the Night",
+      "Vignette",
+      "The Craving (Jenna's Version)",
+      "Lavish",
+      "Navigating",
+      "Snap Back",
+      "Oldies Station",
+      "At the Risk of Feeling Dumb",
+      "Paladin Strait",
+    ],
+  },
+  {
+    key: "breach",
+    title: "Breach",
+    year: 2025,
+    cover: "breach",
+    accent: "#32885f",
+    soft: "#eaf8f1",
+    tracks: [
+      "City Walls",
+      "RAWFEAR",
+      "Drum Show",
+      "Garbage",
+      "The Contract",
+      "Downstairs",
+      "Robot Voices",
+      "Center Mass",
+      "Cottonwood",
+      "One Way",
+      "Days Lie Dormant",
+      "Tally",
+      "Intentions",
+    ],
   },
 ];
 
-const audio = document.querySelector("#audio-player");
-const trackContainer = document.querySelector("#tracks");
+const officialMusicVideos = Object.freeze({
+  "guns for hands": "Pmv8aQKO6k0",
+  "holding on to you": "ktBMxkLUIwY",
+  "ode to sleep": "2OnO3UXFZdE",
+  "car radio": "92XVwY54h5k",
+  "house of gold": "mDyxykpYeu8",
+  "stressed out": "pXRviuL6vMY",
+  ride: "Pw-0pbY9JeU",
+  "fairly local": "HDI9inno86U",
+  "tear in my heart": "nky4me4NP70",
+  "lane boy": "ywvRgGAd2XI",
+  heavydirtysoul: "r_9Kf0D5BTs",
+  jumpsuit: "UOUBW8bkjQ4",
+  levitate: "uv_1AKKKJnk",
+  "nico and the niners": "hMAPyGoqQVw",
+  "my blood": "8mn-FFjIbo8",
+  chlorine: "eJnQBXmZ7Ek",
+  "the hype": "Io2hbcrAYBw",
+  "shy away": "3sO-Y1Zbft4",
+  choker: "2sBRnnnZyFw",
+  saturday: "FiXVRdotCEk",
+  "the outside": "eNcvblM8-_o",
+  overcompensate: "53tgVlXBZVg",
+  "next semester": "a5i-KdUQ47o",
+  backslide: "YAmLMohrus4",
+  navigating: "07YtBj3BEBQ",
+  "routines in the night": "AupwoN8QvbU",
+  "the craving (jenna's version)": "yN6OQncqqI0",
+  "paladin strait": "mix9YfaaNa0",
+  "the contract": "QZfH7cFp3Ys",
+  "city walls": "5Ozjel72yjQ",
+});
+
+const albumGrid = document.querySelector("#album-grid");
+const albumNav = document.querySelector("#album-nav");
 const searchInput = document.querySelector("#search-input");
 const searchEmpty = document.querySelector("#search-empty");
-const playButton = document.querySelector("#main-play-button");
-const progressSlider = document.querySelector("#progress-slider");
-const currentTimeLabel = document.querySelector("#current-time");
-const durationLabel = document.querySelector("#duration");
-let currentTrack = -1;
-let visibleTracks = tracks.map((_, index) => index);
-let isShuffle = false;
-let isRepeat = false;
+const selectedAlbumName = document.querySelector("#selected-album-name");
+const selectedAlbumYear = document.querySelector("#selected-album-year");
+const themeToggle = document.querySelector("#theme-toggle");
+const songCount = document.querySelector("#song-count");
+const songList = document.querySelector("#song-list");
+const mobileAlbumSelect = document.querySelector("#mobile-album-select");
+const searchResultsSection = document.querySelector("#search-results");
+const searchResultsCount = document.querySelector("#search-results-count");
+const searchResultsList = document.querySelector("#search-results-list");
+const preferencesStorageKey = "vibeclancy.preferences";
+const preferences = loadPreferences();
 
-function renderTracks() {
-  const query = searchInput.value.trim().toLowerCase();
-  const selectedFilter = document.querySelector(".filter-chip.selected")?.dataset.filter ?? "all";
-  visibleTracks = tracks
-    .map((track, index) => ({ track, index }))
-    .filter(({ track }) => {
-      const matchesSearch = `${track.title} ${track.artist} ${track.mood}`.toLowerCase().includes(query);
-      return matchesSearch && (selectedFilter === "all" || track.category === selectedFilter);
-    })
-    .map(({ index }) => index);
-
-  trackContainer.innerHTML = visibleTracks.map((index) => {
-    const track = tracks[index];
-    const playing = index === currentTrack && !audio.paused;
-    return `<button class="track-row${playing ? " is-playing" : ""}" type="button" data-track="${index}" aria-label="${playing ? "Pause" : "Play"} ${track.title} by ${track.artist}">
-      <span class="track-index">${playing ? "♫" : String(index + 1).padStart(2, "0")}</span>
-      <span class="track-title-wrap"><img class="track-art" src="${track.art}" alt="" /><span class="track-title-copy"><strong>${track.title}</strong><span>${track.artist}</span></span></span>
-      <span class="track-mood">${track.mood}</span><span class="track-duration">${track.duration}</span><span class="track-row-play" aria-hidden="true">${playing ? "Ⅱ" : "▶"}</span>
-    </button>`;
-  }).join("");
-  searchEmpty.hidden = visibleTracks.length !== 0;
-}
-
-function formatTime(seconds) {
-  if (!Number.isFinite(seconds)) return "0:00";
-  const minutes = Math.floor(seconds / 60);
-  return `${minutes}:${String(Math.floor(seconds % 60)).padStart(2, "0")}`;
-}
-
-async function playTrack(index) {
-  if (index < 0 || index >= tracks.length) return;
-  if (index !== currentTrack) {
-    currentTrack = index;
-    const track = tracks[index];
-    audio.src = track.audio;
-    document.querySelector("#player-art").src = track.art;
-    document.querySelector("#player-title").textContent = track.title;
-    document.querySelector("#player-artist").textContent = track.artist;
-    durationLabel.textContent = track.duration;
-    progressSlider.value = "0";
-  }
+function loadPreferences() {
   try {
-    await audio.play();
-    playButton.textContent = "Ⅱ";
-    playButton.setAttribute("aria-label", "Pause");
+    const saved = JSON.parse(window.localStorage.getItem(preferencesStorageKey) ?? "{}");
+    return {
+      albumKey: albums.some((album) => album.key === saved.albumKey) ? saved.albumKey : "breach",
+      mode: saved.mode === "dark" ? "dark" : "light",
+    };
   } catch (error) {
-    playButton.textContent = "▶";
-    playButton.setAttribute("aria-label", "Play");
-    console.error("Unable to play this track:", error);
+    console.error("Unable to load saved VibeClancy preferences.", error);
+    return { albumKey: "breach", mode: "light" };
   }
-  renderTracks();
 }
 
-function pauseTrack() {
-  audio.pause();
-  playButton.textContent = "▶";
-  playButton.setAttribute("aria-label", "Play");
-  renderTracks();
+let selectedAlbumKey = preferences.albumKey;
+
+function applyAlbumTheme(album) {
+  document.documentElement.style.setProperty("--album-accent", album.accent);
+  document.documentElement.style.setProperty("--album-soft", album.soft);
 }
 
-function nextTrack() {
-  if (!tracks.length) return;
-  let next = currentTrack < 0 ? 0 : (currentTrack + 1) % tracks.length;
-  if (isShuffle && tracks.length > 1) {
-    do { next = Math.floor(Math.random() * tracks.length); } while (next === currentTrack);
+function savePreferences() {
+  try {
+    window.localStorage.setItem(preferencesStorageKey, JSON.stringify({
+      albumKey: selectedAlbumKey,
+      mode: document.documentElement.dataset.mode,
+    }));
+  } catch (error) {
+    console.error("Unable to save VibeClancy preferences.", error);
   }
-  playTrack(next);
 }
 
-trackContainer.addEventListener("click", (event) => {
-  const row = event.target.closest("[data-track]");
-  if (!row) return;
-  const index = Number(row.dataset.track);
-  if (index === currentTrack && !audio.paused) pauseTrack();
-  else playTrack(index);
-});
+function setColorMode(mode) {
+  const isDark = mode === "dark";
+  document.documentElement.dataset.mode = mode;
+  themeToggle.setAttribute("aria-pressed", String(isDark));
+  themeToggle.setAttribute("aria-label", `Switch to ${isDark ? "light" : "dark"} mode`);
+  document.querySelector("#theme-label").textContent = isDark ? "Light mode" : "Dark mode";
+  document.querySelector(".theme-icon").textContent = isDark ? "☀" : "☾";
+}
 
-document.querySelectorAll("[data-play]").forEach((button) => {
-  button.addEventListener("click", () => playTrack(Number(button.dataset.play)));
-});
-document.querySelectorAll("[data-filter]").forEach((button) => {
-  button.addEventListener("click", () => {
-    document.querySelector(".filter-chip.selected")?.classList.remove("selected");
-    button.classList.add("selected");
-    renderTracks();
+function renderAlbums() {
+  const query = searchInput.value.trim().toLowerCase();
+  const matchingTracks = findTrackMatches(query);
+  const filteredAlbums = albums.filter((album) =>
+    `${album.title} ${album.year}`.toLowerCase().includes(query)
+      || matchingTracks.some((track) => track.album.key === album.key),
+  );
+
+  albumGrid.innerHTML = filteredAlbums.map((album) => {
+    const content = `<span class="album-art ${album.cover}" aria-hidden="true"><span>TWENTY ONE<br />PILOTS</span><strong>${album.title}</strong><small>${album.year}</small></span>
+      <span class="album-card-copy"><strong>${album.title}</strong><span>${album.year} · Twenty One Pilots</span></span>`;
+
+    const classes = ["album-card"];
+    if (album.key === selectedAlbumKey) classes.push("selected");
+    return `<button class="${classes.join(" ")}" type="button" data-album="${album.key}" aria-pressed="${album.key === selectedAlbumKey}">${content}</button>`;
+  }).join("");
+  searchEmpty.hidden = filteredAlbums.length !== 0;
+  document.querySelector("#album-count").textContent = `${filteredAlbums.length} album${filteredAlbums.length === 1 ? "" : "s"}`;
+}
+
+function renderAlbumNavigation() {
+  albumNav.innerHTML = albums.map((album) =>
+    `<a class="nav-link playlist-link${album.key === selectedAlbumKey ? " active" : ""}" href="#discography" data-nav-album="${album.key}"><span class="playlist-dot dot-blue"></span><span>${album.title}</span></a>`,
+  ).join("");
+  mobileAlbumSelect.replaceChildren();
+  albums.forEach((album) => {
+    const option = document.createElement("option");
+    option.value = album.key;
+    option.textContent = album.title;
+    mobileAlbumSelect.append(option);
   });
+  mobileAlbumSelect.value = selectedAlbumKey;
+}
+
+function selectAlbum(key) {
+  const album = albums.find((item) => item.key === key);
+  if (!album) return;
+
+  selectedAlbumKey = album.key;
+  applyAlbumTheme(album);
+  selectedAlbumName.textContent = album.title;
+  selectedAlbumYear.textContent = `${album.year} · Twenty One Pilots`;
+  renderAlbums();
+  renderAlbumNavigation();
+  renderSongs();
+  savePreferences();
+}
+
+function findTrackMatches(query) {
+  if (!query) return [];
+  return albums.flatMap((album) =>
+    album.tracks.flatMap((title, index) =>
+      title.toLowerCase().includes(query) ? [{ album, title, index }] : [],
+    ),
+  );
+}
+
+function createSongRow(album, title, index, showAlbum = false) {
+  const row = document.createElement("div");
+  row.className = "song-row";
+  row.setAttribute("role", "listitem");
+
+  const number = document.createElement("span");
+  number.className = "song-number";
+  number.textContent = String(index + 1).padStart(2, "0");
+
+  const copy = document.createElement("div");
+  copy.className = "song-copy";
+  const name = document.createElement("span");
+  name.className = "song-title";
+  name.textContent = title;
+  copy.append(name);
+  if (showAlbum) {
+    const albumLabel = document.createElement("span");
+    albumLabel.className = "song-album";
+    albumLabel.textContent = `${album.title} · ${album.year}`;
+    copy.append(albumLabel);
+  }
+
+  const videoId = officialMusicVideos[title.toLowerCase()];
+  const query = `Twenty One Pilots ${title} official music video`;
+  const playLink = document.createElement("a");
+  playLink.className = "song-play";
+  playLink.href = videoId
+    ? `https://www.youtube.com/watch?v=${videoId}`
+    : `https://www.youtube.com/results?search_query=${encodeURIComponent(query)}`;
+  playLink.target = "_blank";
+  playLink.rel = "noopener noreferrer";
+  playLink.title = videoId ? "Watch the official video on YouTube" : "Search YouTube for the official video";
+  playLink.setAttribute(
+    "aria-label",
+    `${videoId ? "Watch" : "Search for"} ${title} on YouTube (opens in a new tab)`,
+  );
+
+  const playIcon = document.createElement("span");
+  playIcon.setAttribute("aria-hidden", "true");
+  playIcon.textContent = "▶";
+  playLink.append(playIcon);
+  row.append(number, copy, playLink);
+  return row;
+}
+
+function renderSongs() {
+  const album = albums.find((item) => item.key === selectedAlbumKey);
+  songCount.textContent = `${album.tracks.length} songs`;
+  songList.replaceChildren();
+  songList.scrollTop = 0;
+  album.tracks.forEach((title, index) => {
+    songList.append(createSongRow(album, title, index));
+  });
+}
+
+function renderSearchResults() {
+  const matches = findTrackMatches(searchInput.value.trim().toLowerCase());
+  searchResultsList.replaceChildren();
+  searchResultsSection.hidden = matches.length === 0;
+  searchResultsCount.textContent = `${matches.length} song${matches.length === 1 ? "" : "s"}`;
+  matches.forEach(({ album, title, index }) => {
+    searchResultsList.append(createSongRow(album, title, index, true));
+  });
+}
+
+albumGrid.addEventListener("click", (event) => {
+  const card = event.target.closest("[data-album]");
+  if (card) selectAlbum(card.dataset.album);
 });
-document.querySelectorAll("[data-scroll]").forEach((button) => {
-  button.addEventListener("click", () => document.getElementById(button.dataset.scroll)?.scrollIntoView({ behavior: "smooth" }));
+
+albumNav.addEventListener("click", (event) => {
+  const link = event.target.closest("[data-nav-album]");
+  if (link) selectAlbum(link.dataset.navAlbum);
 });
-searchInput.addEventListener("input", renderTracks);
-playButton.addEventListener("click", () => {
-  if (currentTrack < 0) playTrack(0);
-  else if (audio.paused) playTrack(currentTrack);
-  else pauseTrack();
+
+mobileAlbumSelect.addEventListener("change", () => selectAlbum(mobileAlbumSelect.value));
+searchInput.addEventListener("input", () => {
+  renderAlbums();
+  renderSearchResults();
 });
-document.querySelector("#next-button").addEventListener("click", nextTrack);
-document.querySelector("#previous-button").addEventListener("click", () => {
-  if (audio.currentTime > 3) audio.currentTime = 0;
-  else playTrack(currentTrack <= 0 ? tracks.length - 1 : currentTrack - 1);
-});
-document.querySelector("#shuffle-button").addEventListener("click", (event) => {
-  isShuffle = !isShuffle;
-  event.currentTarget.classList.toggle("enabled", isShuffle);
-});
-document.querySelector("#repeat-button").addEventListener("click", (event) => {
-  isRepeat = !isRepeat;
-  audio.loop = isRepeat;
-  event.currentTarget.classList.toggle("enabled", isRepeat);
-});
-document.querySelector("#volume-slider").addEventListener("input", (event) => {
-  audio.volume = Number(event.target.value) / 100;
-});
-document.querySelector("#like-button").addEventListener("click", (event) => {
-  const liked = event.currentTarget.classList.toggle("liked");
-  event.currentTarget.textContent = liked ? "♥" : "♡";
-  event.currentTarget.setAttribute("aria-label", liked ? "Remove saved song" : "Save song");
-});
-document.querySelector("#mix-button").addEventListener("click", () => {
-  const first = Math.floor(Math.random() * tracks.length);
-  playTrack(first);
-});
-document.querySelector(".add-playlist").addEventListener("click", () => {
-  const name = window.prompt("What would you like to call your playlist?");
-  if (!name?.trim()) return;
-  const link = document.createElement("a");
-  link.className = "nav-link playlist-link";
-  link.href = "#your-library";
-  link.innerHTML = '<span class="playlist-dot dot-blue"></span><span></span>';
-  link.querySelector("span:last-child").textContent = name.trim();
-  document.querySelector(".playlist-label").after(link);
+themeToggle.addEventListener("click", () => {
+  setColorMode(document.documentElement.dataset.mode === "dark" ? "light" : "dark");
+  savePreferences();
 });
 document.addEventListener("keydown", (event) => {
   if ((event.metaKey || event.ctrlKey) && event.key.toLowerCase() === "k") {
@@ -197,23 +422,13 @@ document.addEventListener("keydown", (event) => {
     searchInput.focus();
   }
 });
-audio.addEventListener("timeupdate", () => {
-  if (!audio.duration) return;
-  progressSlider.value = String((audio.currentTime / audio.duration) * 100);
-  currentTimeLabel.textContent = formatTime(audio.currentTime);
-  durationLabel.textContent = formatTime(audio.duration);
-});
-progressSlider.addEventListener("input", () => {
-  if (audio.duration) audio.currentTime = (Number(progressSlider.value) / 100) * audio.duration;
-});
-audio.addEventListener("ended", () => {
-  if (!isRepeat) nextTrack();
-});
-audio.addEventListener("pause", () => {
-  if (audio.ended) return;
-  playButton.textContent = "▶";
-  playButton.setAttribute("aria-label", "Play");
-  renderTracks();
-});
-audio.volume = 0.7;
-renderTracks();
+
+const initialAlbum = albums.find((album) => album.key === selectedAlbumKey);
+selectedAlbumName.textContent = initialAlbum.title;
+selectedAlbumYear.textContent = `${initialAlbum.year} · Twenty One Pilots`;
+applyAlbumTheme(initialAlbum);
+setColorMode(preferences.mode);
+renderAlbums();
+renderAlbumNavigation();
+renderSongs();
+renderSearchResults();
