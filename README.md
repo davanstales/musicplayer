@@ -1,4 +1,4 @@
-# Cloudwave
+# VibeIT
 
 A responsive, sky-blue music player with a Spotify-inspired library layout.
 
